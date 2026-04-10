@@ -1,0 +1,5 @@
+.env
+venv/
+risk_analysis/
+node_modules/
+__pycache__/
