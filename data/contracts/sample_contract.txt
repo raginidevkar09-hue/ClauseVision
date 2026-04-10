@@ -1,0 +1,30 @@
+SAMPLE CONTRACT AGREEMENT
+
+This is a sample contract for testing the Legal Contract Risk Analysis System.
+
+PARTIES:
+This agreement is between ABC Corporation ("Company") and XYZ Services ("Client").
+
+PAYMENT TERMS:
+Client shall pay Company within 60 days of receiving invoice. Late payments will incur interest at 2% per month. No advance payments are required.
+
+TERMINATION:
+Either party may terminate this agreement with 15 days written notice. Upon termination, Client shall pay for all services rendered up to the termination date.
+
+LIABILITY AND INDEMNIFICATION:
+Company's total liability under this agreement shall not exceed $1,000,000. Client agrees to indemnify Company against all claims arising from Client's use of the services.
+
+INTELLECTUAL PROPERTY:
+All deliverables, code, and materials created by Company remain the property of Company. Client receives a non-exclusive license to use the deliverables for their business purposes.
+
+DATA PROTECTION:
+Both parties agree to comply with applicable data protection laws. Company will implement reasonable security measures to protect Client data.
+
+FORCE MAJEURE:
+Neither party shall be liable for delays caused by events beyond their reasonable control, including natural disasters, war, or government regulations.
+
+GOVERNING LAW:
+This agreement shall be governed by the laws of the State of California.
+
+SIGNATURES:
+[Signatures would go here]

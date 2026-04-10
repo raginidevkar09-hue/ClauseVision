@@ -1,0 +1,25 @@
+
+# Payment Terms Policy
+All contracts must include payment terms that require payment within 30 days of invoice date.
+Late payment penalties must not exceed 1.5% per month.
+Advance payments are required for contracts over $100,000.
+
+# Termination Policy
+Contracts must allow termination with 30 days written notice.
+Termination fees must not exceed 10% of remaining contract value.
+Force majeure clauses must be mutual and reasonable.
+
+# Liability Policy
+Company liability must be limited to the contract value.
+Indemnification clauses must be mutual.
+Warranties must be limited to 12 months.
+
+# Data Protection Policy
+All contracts must comply with GDPR and CCPA requirements.
+Data processing agreements must be included for EU customers.
+Breach notification requirements must be within 72 hours.
+
+# Intellectual Property Policy
+Company retains all IP rights to deliverables.
+Client IP must be clearly identified and protected.
+Open source licenses must be approved by legal department.

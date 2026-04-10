@@ -1,0 +1,877 @@
+[
+  {
+    "contract": {
+      "id": "9de71652",
+      "filename": "sample_contract.pdf",
+      "status": "analyzed",
+      "created_at": "2026-04-06T12:50:06.677487",
+      "overall_risk_score": 90,
+      "risk_level": "CRITICAL",
+      "summary": "Extracted 39 clauses. Overall risk is CRITICAL. Identified 19 risk items."
+    },
+    "clauses": [
+      {
+        "id": "f3411492-ff5f-421f-a61e-2745bc3ceb1a",
+        "clause_type": "Payment Terms",
+        "text": "In consideration for CONSULTANT accomplishing said result, COMMISSION agrees to pay CONSULTANT as follows: A. Total payment is not to exceed $_____for time and materials at the rates and conditions set forth in Exhibit B: Fee Schedule, which by this reference is incorporated herein. B. In no event, will the CONSULTANT be reimbursed for overhead costs at a rate that exceeds the overhead rate set forth in the Fee Schedule. C. Transportation and subsistence costs shall not exceed the rates authorized to employees under current U.S. General Service Administration rules. D. Reimbursable expenses will be billed by CONSULTANT and processed for payment upon approval of the Contract Manager. E. Progress payments will be made no less than monthly in arrears based on satisfactory services provided and actual allowable incurred costs. A pro rata portion of the CONSULTANT\u2019s fixed fee, if applicable, will be included in the monthly progress payments. If CONSULTANT fails to submit the required deliverable items according to the schedule set forth in the Scope of Services, the COMMISSION may delay payment and/or terminate this Agreement in accordance with the provisions of Section 4 of this Agreement. F. No payment will be made prior to approval of any work, nor for any work performed prior to approval of this Agreement. G. CONSULTANT shall not exceed milestone cost estimates as shown in Exhibit B, except with the prior written approval of the Contract Manager. H. The CONSULTANT will be reimbursed after receipt by the COMMISSION\u2019s Contract Manager of itemized invoices. Invoices shall be submitted no later than 45calendar days after the performance of work for which the CONSULTANT is billing. Invoices shall be mailed to the COMMISSION\u2019s Contract Manager at the following address: SCCRTC, 1523 Pacific Ave, Santa Cruz, CA, 95060 The invoices must include the following information: 1. Labor (staff name, hours charged, hourly billing rate, current charges and cumulative charges) performed during the billing period by task; 2. Itemized expenses incurred during the billing period; 3. Total invoice/payment requested; 4. Total amount previously paid under this Agreement; 5. Report of expenditures by CONSULTANT and subconsultants for each task and subtask or milestone and estimated percentage completion by such divisions of work; 6. Written progress reports, in a format to be mutually agreed upon, that is sufficiently detailed for the Contract Manager to determine if the CONSULTANT is performing to expectations and is on schedule; provides communication of interim findings; addresses any difficulties or special problems encountered, so remedies can be developed; and other information as requested by COMMISSION. 7. CONSULTANT's final invoice must be submitted within 60-calendar days after acceptance of the CONSULTANT\u2019s work by the Contract Manager. I. For personnel subject to prevailing wage rates as described in the California Labor Code, all salary increases, which are the direct result of changes in the prevailing wage rates are reimbursable.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "Analysis error: 'list' object has no attribute 'get'"
+      },
+      {
+        "id": "326e7cd0-d3cc-41cb-8b88-55cb920112f4",
+        "clause_type": "Termination",
+        "text": "4. EARLY TERMINATION. A. COMMISSION may terminate this Agreement for its convenience any time, in whole or part, by giving CONSULTANT thirty-day (30-day) written notice thereof. Within thirty days of the COMMISSION's receipt of CONSULTANT's final billing, COMMISSION shall pay CONSULTANT its allowable costs incurred to date of termination and those allowable costs determined by COMMISSION to be reasonably necessary to effect such termination. Thereafter, CONSULTANT shall have no further claims against COMMISSION under this Agreement. B. COMMISSION may terminate this Agreement for CONSULTANT's default if a federal or state proceeding for the relief of debtors is undertaken by or against CONSULTANT, or CONSULTANT's principal, or if CONSULTANT or CONSULTANT's principal makes an assignment for the benefit of creditors, or if CONSULTANT breaches any term(s) or violates any provision(s) of this Agreement and does not cure such breach or violation within ten (10) days after written notice thereof by COMMISSION. CONSULTANT shall be liable for any and all reasonable costs incurred by COMMISSION as a result of such default, including but not limited to reprocurement costs of the same or similar services defaulted by CONSULTANT under this Agreement. C. CONSULTANT may terminate this Agreement by giving the COMMISSION at least one hundred and twenty (120) days advance written notice. CONSULTANT shall be liable for any and all reasonable costs incurred by COMMISSION as a result of such default, including but not limited to reprocurement costs of the same or similar services defaulted or not provided by CONSULTANT under this Agreement.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The contract clause allows for termination with 30 days written notice, which aligns with the company's Termination Policy. However, the clause does not specify any limitations on termination fees, which may exceed 10% of the remaining contract value. Additionally, the clause does not include mutual force majeure provisions, which may increase operational risk. The liability policy is not fully met as the contract does not specify mutual indemnification clauses. Overall, the risk level is medium due to potential financial and operational risks."
+      },
+      {
+        "id": "9924061b-8a8d-4e18-9690-f3fdfc5a4e34",
+        "clause_type": "Liability and Indemnification",
+        "text": "5. INDEMNIFICATION FOR DAMAGES, TAXES AND CONTRIBUTIONS. CONSULTANT shall exonerate, indemnify, defend, and hold harmless the COMMISSION (which for the purpose of this Agreement shall include, without limitation, its officers, agents, employees and volunteers) from and against: A. Any and all claims, demands, losses, damages, defense costs, or liability of any kind or nature which COMMISSION may sustain or incur or which may be imposed upon it for injury to or death of persons, or damage to property which arise out of, pertain to, or relate to CONSULTANT\u2019S negligence, recklessness, or willful misconduct under the terms of this Agreement. Such indemnification includes any damage to the person(s), or property(ies) of CONSULTANT and third persons.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The indemnification clause does not limit liability to the contract value, which is a high-severity policy compliance issue. Additionally, the clause does not specify that indemnification is mutual, which could lead to legal exposure. However, the clause does not pose a critical risk as it does not expose the company to unlimited liability or violate other company policies."
+      },
+      {
+        "id": "28df1076-be75-4f52-9c59-233a484fc844",
+        "clause_type": "Insurance",
+        "text": "CONSULTANT, at its sole cost and expense, for the full term of this Agreement, and any extensions thereof, shall obtain and maintain at minimum compliance with all of the following insurance coverage(s) and requirements.  Such insurance coverage shall be primary coverage as respects COMMISSION and any insurance or self-insurance maintained by COMMISSION shall be excess of CONSULTANT\u2019s insurance coverage and shall not contribute to it.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The contract clause requires the consultant to obtain primary insurance coverage, which may lead to increased financial costs for the consultant. Additionally, the clause does not explicitly address the consultant's liability limits, which may not align with the company's liability policy of limiting liability to the contract value. This discrepancy may lead to potential legal exposure and operational risks if not properly addressed."
+      },
+      {
+        "id": "638adb66-58ea-4f64-8caa-375387c96045",
+        "clause_type": "Termination",
+        "text": "In the event the CONSULTANT fails to keep in effect at all times insurance coverage as herein provided, the COMMISSION may, in addition to any other remedies it may have, terminate this Agreement  upon occurrence of such event.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause allows the COMMISSION to terminate the Agreement without a 30-day written notice, which violates the Termination Policy. Additionally, the clause does not specify any termination fees, which could potentially exceed 10% of the remaining contract value. This poses a financial impact and legal exposure risk."
+      },
+      {
+        "id": "1398d219-09c0-47a9-9e27-e6f3ec1371a6",
+        "clause_type": "Liability and Indemnification",
+        "text": "A. Any and all claims, demands, losses, damages, defense costs, or liability of any kind or nature which COMMISSION may sustain or incur or which may be imposed upon it for injury to or death of persons, or damage to property which arise out of, pertain to, or relate to CONSULTANT\u2019S negligence, recklessness, or willful misconduct under the terms of this Agreement.",
+        "risk_level": "HIGH",
+        "risk_score": 75,
+        "explanation": "The liability clause does not limit company liability to the contract value, which is a direct violation of the Liability Policy. This poses a significant financial risk and legal exposure."
+      },
+      {
+        "id": "e958bc3b-1f63-49dd-8c89-97f7366c6bfb",
+        "clause_type": "Confidentiality Agreement",
+        "text": "None explicitly present in this chunk.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The risk level is medium because while the company policies are not explicitly violated, the absence of a confidentiality agreement clause leaves the company exposed to potential data breaches and intellectual property theft. This could lead to legal exposure and operational risks, particularly in the event of a data breach or IP dispute."
+      },
+      {
+        "id": "465a858b-e5ae-4f1f-95be-d4ca1a5f919c",
+        "clause_type": "Force Majeure",
+        "text": "None explicitly present in this chunk.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of a force majeure clause may lead to legal exposure and operational risk if unforeseen circumstances affect the contract, and the company's liability policy may be compromised if the clause is not mutual and reasonable."
+      },
+      {
+        "id": "3417a66a-4878-484d-b7cf-9d8e46f4d517",
+        "clause_type": "Governing Law and Dispute Resolution",
+        "text": "None explicitly present in this chunk.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The lack of a governing law and dispute resolution clause in the contract increases the risk of legal exposure and operational risk, as it may lead to uncertainty and potential disputes in case of a breach or termination. Additionally, it may not comply with the company's policies on liability, data protection, and termination."
+      },
+      {
+        "id": "1c39a36f-9317-4cd6-ae93-9298fbc92971",
+        "clause_type": "Data Protection and Privacy",
+        "text": "None explicitly present in this chunk.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of a Data Protection and Privacy clause in the contract may lead to non-compliance with GDPR and CCPA requirements, potentially resulting in significant financial and legal consequences. Although company policies are in place, the lack of explicit clause in the contract increases the risk of non-compliance and potential disputes."
+      },
+      {
+        "id": "8d1b98e0-5ae7-46de-8818-248dafa07454",
+        "clause_type": "Warranty and Limitation of Liability",
+        "text": "CONSULTANT warrants that in the performance of this Agreement, it shall exercise usual and customary professional care in its efforts to comply with all applicable federal, state and local laws, statutes and ordinances and all lawful orders, rules and regulations promulgated thereunder.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The warranty clause does not explicitly limit liability to the contract value, which may not comply with the company's liability policy. This could lead to potential financial and legal exposure, but it does not appear to be a critical issue at this time."
+      },
+      {
+        "id": "82c2fca5-1001-45c0-b5af-86bf79fc43aa",
+        "clause_type": "Payment Terms",
+        "text": "None explicitly present in this chunk.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The contract does not explicitly state payment terms, which may not comply with the company's 30-day policy, posing a financial impact and potential legal exposure."
+      },
+      {
+        "id": "b99bc86d-47fc-4f16-8e9e-413fa348f916",
+        "clause_type": "Payment Terms",
+        "text": "No payment terms are explicitly mentioned in the contract text.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of explicit payment terms may lead to disputes and non-compliance with the company's 30-day payment policy, potentially resulting in financial losses and legal exposure."
+      },
+      {
+        "id": "679606ab-e767-4d9b-9fe9-193053eb702c",
+        "clause_type": "Termination",
+        "text": "In the event of CONSULTANT\u2019s non-compliance with the non-discrimination clauses of this Agreement or with any of the said rules, regulations or orders  the COMMISSION may cancel, terminate or suspend the Agreement in whole or in part. CONSULTANT may also be declared ineligible for further agreements with the COMMISSION.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause allows the COMMISSION to cancel or terminate the Agreement without notice, which may result in significant financial impact and legal exposure. Additionally, the clause does not specify any termination fees, which may exceed the company's 10% limit. The clause also does not provide for mutual force majeure clauses, which may leave the company vulnerable to unforeseen circumstances."
+      },
+      {
+        "id": "ee4ec079-80fd-408e-9df6-ca3876880786",
+        "clause_type": "Liability and Indemnification",
+        "text": "No explicit liability and indemnification clause is mentioned in the contract text.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The lack of explicit liability and indemnification clause may not properly limit company liability, potentially exposing the company to financial and legal risks. Compliance with company policies is also a concern, as the liability policy requires mutual indemnification clauses and limited liability to the contract value."
+      },
+      {
+        "id": "17dc7342-b080-49b1-9920-a133e997c35a",
+        "clause_type": "Intellectual Property Rights",
+        "text": "All material, data, information, and written, graphic or other work produced under this Agreement is subject to the unqualified and unconditional right of the COMMISSION to use, reproduce, publish, display, and make derivative use of all such work, or any part of it, free of charge and in any manner and for any purpose; and to authorize others to do so.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause grants the Commission an unconditional and unqualified right to use, reproduce, and make derivative use of all work produced under the agreement, free of charge and in any manner. This could lead to significant financial impact and legal exposure for the company, as it may lose control over its intellectual property and potentially face costly disputes. Additionally, this clause does not align with the company's Intellectual Property Policy, which requires the company to retain all IP rights to deliverables."
+      },
+      {
+        "id": "518d0355-5caa-4817-85a3-06adf5adc0c9",
+        "clause_type": "Confidentiality Agreements",
+        "text": "No explicit confidentiality agreement is mentioned in the contract text.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of an explicit confidentiality agreement increases the risk of intellectual property theft and potential legal exposure, despite compliance with company policies. This risk is mitigated by the company's liability policy, but the lack of a confidentiality agreement still poses a moderate risk."
+      },
+      {
+        "id": "9668a0b4-6aa5-4fb2-925f-4cf355c42d19",
+        "clause_type": "Force Majeure",
+        "text": "No explicit force majeure clause is mentioned in the contract text.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of a force majeure clause may lead to legal exposure and operational risk, as it does not provide a clear framework for handling unforeseen circumstances. This may result in disputes and potential financial losses."
+      },
+      {
+        "id": "64ee53a3-cb3d-4ffb-a8bd-54e7cecac496",
+        "clause_type": "Governing Law and Dispute Resolution",
+        "text": "No explicit governing law and dispute resolution clause is mentioned in the contract text.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of a governing law and dispute resolution clause may lead to legal uncertainty and increased legal exposure, potentially resulting in higher costs and reputational damage. Additionally, it may not align with the company's policies, such as the liability policy, which requires mutual indemnification clauses and limited warranties."
+      },
+      {
+        "id": "2d381b53-6782-44f7-84e9-91457cf99328",
+        "clause_type": "Data Protection and Privacy",
+        "text": "No explicit data protection and privacy clause is mentioned in the contract text.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of an explicit data protection and privacy clause in the contract increases the risk of non-compliance with GDPR and CCPA requirements, as well as the company's own data protection policy. This may lead to potential financial losses, legal exposure, and operational risks if a data breach occurs and the company is not adequately prepared to respond."
+      },
+      {
+        "id": "f016b43a-6933-4900-b863-5c62703761e0",
+        "clause_type": "Warranty and Limitation of Liability",
+        "text": "No explicit warranty and limitation of liability clause is mentioned in the contract text.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The lack of an explicit warranty and limitation of liability clause poses a moderate risk due to potential unlimited liability and non-compliance with the company's liability policy, which could result in significant financial and legal exposure."
+      },
+      {
+        "id": "54ad1cf8-74be-4296-a480-aca41296018a",
+        "clause_type": "Insurance Requirements",
+        "text": "CONSULTANT is responsible for all insurance (workers compensation, unemployment, etc.) and all payroll related taxes.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause shifts the responsibility of insurance and payroll-related taxes to the consultant, which may expose the company to financial and operational risks if the consultant fails to meet these obligations. Additionally, this clause does not align with the company's liability policy, which requires mutual indemnification clauses. This discrepancy may lead to potential legal exposure and compliance issues."
+      },
+      {
+        "id": "69ace896-4015-4db4-97cc-d00cc1a771fd",
+        "clause_type": "Confidentiality Agreement",
+        "text": "All information derived from these deliverables is deemed confidential and may not be disclosed to any other party without the express prior written consent of COMMISSION.  No information obtained during audit work performed under this Agreement may be used by CONSULTANT for any purpose (internal or external), nor may the information be discussed with others without the prior written consent of COMMISSION.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The confidentiality agreement clause may pose a medium risk due to its broad scope, which could potentially limit the consultant's ability to use information obtained during audit work for any purpose, including internal purposes. This may lead to operational risks and potential disputes. Additionally, the clause does not explicitly address the consultant's obligations regarding client IP, which may not align with the company's IP policy."
+      },
+      {
+        "id": "5154798a-5dfb-4bd7-ab57-b55c2a3ef13d",
+        "clause_type": "Termination",
+        "text": "For breach or violation of this warranty, COMMISSION shall have the right in its discretion to terminate the Agreement without liability; to pay only for the value of the work actually performed; or to deduct from the contract price; or otherwise recover the full amount of such rebate, kickback or other unlawful consideration.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause allows for termination without liability, which may not align with the company's Termination Policy requiring 30 days written notice and limiting termination fees to 10% of the remaining contract value. Additionally, the clause does not specify a time limit for the warranty, which may exceed the company's 12-month warranty limit."
+      },
+      {
+        "id": "5c3c11e9-e731-4fce-a8a1-103bf0f2ba94",
+        "clause_type": "Governing Law and Dispute Resolution",
+        "text": "This Agreement shall be construed under the laws of the State of California.  Pending final resolution of a dispute hereunder, CONSULTANT shall proceed diligently with the performance of this Agreement and shall comply with COMMISSION\u2019s instructions.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause does not specify a jurisdiction for dispute resolution, which may lead to increased legal exposure and operational risk. Additionally, the clause does not address data protection requirements, which may not comply with company policies."
+      },
+      {
+        "id": "24e1d0cb-729d-44dc-a1d9-6b271c83a38c",
+        "clause_type": "Payment Terms",
+        "text": "Any subcontract in excess of $25,000 entered into as a result of this contract, shall contain all the provisions required by this Agreement to be applicable to those subconsultants.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause does not specify payment terms, which may not comply with the company's 30-day payment policy, and may also not include late payment penalties or advance payments, potentially exposing the company to financial and legal risks."
+      },
+      {
+        "id": "b96df97e-be35-4f1d-a34d-a9b3349fde33",
+        "clause_type": "Nonassignment",
+        "text": "The CONSULTANT shall not assign the Agreement without the prior written consent of the COMMISSION.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The nonassignment clause may limit the company's ability to transfer the contract to another party, potentially affecting financial impact and operational risk. However, it does not directly conflict with company policies, and the requirement for prior written consent from the commission may mitigate some risks."
+      },
+      {
+        "id": "70d38fa1-ec48-4ef2-98c8-791de0a96df4",
+        "clause_type": "Warranty and Limitation of Liability",
+        "text": "The CONSULTANT warrants that this Agreement was not obtained or secured through rebates kickbacks or other unlawful consideration, either promised or paid to any COMMISSION employee.  For breach or violation of this warranty, COMMISSION shall have the right in its discretion to terminate the Agreement without liability; to pay only for the value of the work actually performed; or to deduct from the contract price; or otherwise recover the full amount of such rebate, kickback or other unlawful consideration.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause may not properly limit liability, as it allows for termination without liability, but also allows for deducting from the contract price or recovering the full amount of the rebate/kickback, which could still result in significant financial exposure. Additionally, the clause does not specify a time limit for the warranty, which may not comply with the company's policy of limiting warranties to 12 months."
+      },
+      {
+        "id": "9f46b8e8-db51-432b-a6d7-1f716acd9087",
+        "clause_type": "Force Majeure",
+        "text": "No clause in this Agreement shall be interpreted to require the performance of any obligation or warranty if such performance is prevented or delayed by causes beyond the reasonable control of the party obligated to perform, including but not limited to acts of God, war, terrorism, riots, embargoes, strikes, labor or material shortages, transportation interruptions, and governmental actions or regulations.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The force majeure clause is mutual and reasonable, but it does not specify a time limit for the duration of the force majeure event, which could lead to prolonged delays and potential financial losses. Additionally, the clause does not explicitly limit the company's liability, which may expose the company to higher financial risks."
+      },
+      {
+        "id": "976c351b-0d13-4b00-b20c-36bdeaa221cb",
+        "clause_type": "Payment Terms",
+        "text": "B. COMMISSION DESIGNEE: The Executive Director of COMMISSION, or his or her designee, shall have the authority to act for and exercise any of the rights of COMMISSION as set forth in this Agreement subsequent to, and in accordance with the authorization granted by the COMMISSION.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The payment terms clause does not explicitly state the payment timeline, which may not comply with the company's 30-day payment policy, posing a medium risk of non-compliance and potential financial and operational issues."
+      },
+      {
+        "id": "f0e52a00-a0e1-48b9-9696-4b55c64d7a8b",
+        "clause_type": "Termination",
+        "text": "C. COMPLETE AGREEMENT, INCLUDING ATTACHMENTS. This Agreement includes all exhibits, attachments, and documents incorporated herein and made applicable by reference, constitutes the complete and exclusive statement of the terms and conditions of the Agreement between COMMISSION and CONSULTANT, and supersedes all prior representations, understandings and communications.",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "This clause does not contain any termination provisions, force majeure clauses, liability limits, or data protection requirements, making it compliant with company policies. However, it does not provide any termination terms, which may be a concern if the company needs to terminate the contract."
+      },
+      {
+        "id": "642c11e4-cbcd-4596-861f-10e5ec1e1bba",
+        "clause_type": "Liability and Indemnification",
+        "text": "C. COMPLETE AGREEMENT, INCLUDING ATTACHMENTS. The invalidity in whole or in part of any term or condition of this Agreement shall not affect the validity of other terms or conditions. The COMMISSION\u2019s waiver of CONSULTANT's performance of any term(s) or condition(s) of this Agreement shall not be construed as a waiver for any future performance of such term(s) or conditions(s)",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause does not explicitly limit the company's liability to the contract value, which is a high-severity policy compliance issue. However, it does not pose an immediate legal or operational risk, as it does not appear to shift liability to the consultant or create an unreasonable burden on the company."
+      },
+      {
+        "id": "fa1dd36c-c82e-4c8b-a3fa-6972bf8532c1",
+        "clause_type": "Intellectual Property Rights",
+        "text": "None explicitly mentioned",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of an explicit intellectual property rights clause in the contract increases the risk of disputes over ownership and usage of deliverables, potentially leading to financial and legal exposure. Additionally, the lack of clear guidelines for client IP protection and open source licenses may not align with the company's policies, increasing operational risk."
+      },
+      {
+        "id": "22c46ad6-4a0a-48cb-8dc4-2085b27170c3",
+        "clause_type": "Confidentiality Agreement",
+        "text": "None explicitly mentioned",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The lack of a confidentiality agreement clause in the contract increases the risk of intellectual property theft and data breaches, which could lead to significant financial and legal consequences. Although company policies are in place, the absence of a specific clause in the contract may lead to disputes and non-compliance issues."
+      },
+      {
+        "id": "5362be42-fbec-41ac-9ab0-a67d70d09435",
+        "clause_type": "Force Majeure",
+        "text": "None explicitly mentioned",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of a force majeure clause may lead to legal exposure and operational risk if unforeseen circumstances affect the contract, and the company's liability policy may be triggered, potentially exceeding the contract value. Additionally, the lack of a mutual and reasonable force majeure clause may conflict with the company's termination policy and liability policy."
+      },
+      {
+        "id": "1afdcab3-1101-4d7f-b699-2c7edd174172",
+        "clause_type": "Governing Law and Dispute Resolution",
+        "text": "None explicitly mentioned",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The lack of a governing law and dispute resolution clause in the contract increases the risk of legal exposure and operational risk, as it may lead to uncertainty and potential disputes in case of a breach or termination. Additionally, it may not comply with the company's policies, such as the Termination Policy, which requires contracts to allow termination with 30 days written notice."
+      },
+      {
+        "id": "d5ecb929-65c6-4cc6-aa7a-88ce002ae55a",
+        "clause_type": "Data Protection and Privacy",
+        "text": "None explicitly mentioned",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The absence of a data protection and privacy clause in the contract increases the risk of non-compliance with GDPR and CCPA requirements, as well as potential breaches of client IP and data. Although company policies are in place, the lack of explicit clause in the contract may lead to operational and legal risks if not addressed."
+      },
+      {
+        "id": "e180b54f-553a-4446-97a9-3957cb4d4cf9",
+        "clause_type": "Warranty and Limitation of Liability",
+        "text": "C. COMPLETE AGREEMENT, INCLUDING ATTACHMENTS. The invalidity in whole or in part of any term or condition of this Agreement shall not affect the validity of other terms or conditions.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause does not explicitly limit company liability, which may not comply with the company's liability policy. This could lead to potential financial and legal exposure, but it does not appear to be a critical issue at this time."
+      },
+      {
+        "id": "f9f3da63-d27b-45fd-8103-44149dbf96ed",
+        "clause_type": "Insurance Requirements",
+        "text": "3. APPROVED AS TO INSURANCE:  ___________________________",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "The clause does not specify any insurance requirements, which may lead to potential financial and legal exposure if the company is not adequately insured. Additionally, it does not comply with the company's policies regarding liability, indemnification, and warranties, which may lead to operational risks and compliance issues."
+      }
+    ],
+    "risks": [
+      {
+        "id": "b49043e0-bc62-4d2c-8e15-9b77cbff578e",
+        "category": "Payment Terms Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "106e472d-f87b-4eef-b44d-eb6a95108973",
+        "category": "Termination Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "0d0ca9a3-ece8-453d-b641-2bedff295c6a",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability may not be properly limited",
+        "clause_reference": null,
+        "recommendation": "Review: Liability may not be properly limited"
+      },
+      {
+        "id": "e70911f6-82e4-46a7-9dc3-8be1f0d800d0",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability may not be properly limited",
+        "clause_reference": null,
+        "recommendation": "Review: Liability may not be properly limited"
+      },
+      {
+        "id": "cb319518-765c-4639-90c0-96571138d625",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability may not be properly limited",
+        "clause_reference": null,
+        "recommendation": "Review: Liability may not be properly limited"
+      },
+      {
+        "id": "ea5ae89a-04fd-4d70-a95e-5769729a1a85",
+        "category": "Payment Terms Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "a67aa7f0-9d67-4caa-8afd-e399a8928bb1",
+        "category": "Termination Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "b03fa1e6-68e7-42b7-9875-326906290c61",
+        "category": "Payment Terms Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "7e5987f7-368f-4f53-9a21-c6db836784c4",
+        "category": "Termination Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "9f9c1acf-bf82-4fa3-8bae-ac93fa0efee8",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability may not be properly limited",
+        "clause_reference": null,
+        "recommendation": "Review: Liability may not be properly limited"
+      },
+      {
+        "id": "792b8206-9ab5-4857-abb6-ae2c543912a7",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability may not be properly limited",
+        "clause_reference": null,
+        "recommendation": "Review: Liability may not be properly limited"
+      },
+      {
+        "id": "5fc85952-c2c6-41cc-9a91-0a6dde923142",
+        "category": "Payment Terms Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "eec1625e-e28b-42dc-b911-70c9238b78e5",
+        "category": "Termination Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "01c5fd59-2758-47df-8c61-4ce2b51705b8",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability may not be properly limited",
+        "clause_reference": null,
+        "recommendation": "Review: Liability may not be properly limited"
+      },
+      {
+        "id": "318af2c1-6732-4708-a9e9-12db7cd8deda",
+        "category": "Termination Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "c5dbffff-e42b-4db9-897d-83007e1b63ab",
+        "category": "Payment Terms Policy",
+        "severity": "MEDIUM",
+        "description": "Payment terms may not comply with 30-day policy",
+        "clause_reference": null,
+        "recommendation": "Review: Payment terms may not comply with 30-day policy"
+      },
+      {
+        "id": "6a5aaceb-88d7-48a5-94b3-dba9dced999f",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability may not be properly limited",
+        "clause_reference": null,
+        "recommendation": "Review: Liability may not be properly limited"
+      },
+      {
+        "id": "ad0ced62-65df-461a-8a76-acf9304ed893",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability may not be properly limited",
+        "clause_reference": null,
+        "recommendation": "Review: Liability may not be properly limited"
+      },
+      {
+        "id": "5fe06c5d-9c6e-4f9c-ab6a-59269b6ed533",
+        "category": "Liability and Indemnification",
+        "severity": "HIGH",
+        "description": "The liability clause does not limit company liability to the contract value, which is a direct violation of the Liability Policy. This poses a significant financial risk and legal exposure.",
+        "clause_reference": "Liability and Indemnification",
+        "recommendation": "Review this clause with legal counsel."
+      }
+    ],
+    "overall_risk_score": 90,
+    "summary": "Extracted 39 clauses. Overall risk is CRITICAL. Identified 19 risk items."
+  },
+  {
+    "contract": {
+      "id": "b54edda7",
+      "filename": "Contract_2.pdf",
+      "status": "analyzed",
+      "created_at": "2026-04-10T09:27:36.331764",
+      "overall_risk_score": 25,
+      "risk_level": "LOW",
+      "summary": "Extracted 1 clauses. Overall risk is LOW."
+    },
+    "clauses": [
+      {
+        "id": "a82409fe-79bc-4642-a062-8cb89100953f",
+        "clause_type": "Payment Terms",
+        "text": "Contract for Services Rendered This is a contract entered into by (hereinafter referred to as \"the Provider\") and(hereinafter referred to as \"the Client\") on this date, . The Provider's place of business is and the Client's place of business is . The Client hereby engages the Provider to provide services described herein under \"Scope and Manner of Services.\" The Provider hereby agrees to provide the Client with such services in exchange for consideration described herein under \"Payment for Services Rendered.\" Scope and Manner of Services Services To Be Rendered By Provider: enumerate here each particular task to be performed and its acceptable result, i. e., <1. Audit the Client's business accounting records in accordance with generally accepted accounting principles, and provide to the Client a written audit report conforming to the guidelines of the Institute of Internal Auditors.> Payment for Services Rendered The Client shall pay the Provider for services rendered according to the Payment Schedule attached, within calendar days of the date on any invoice for services rendered from the Provider. Should the Client fail to pay the Provider the full amount specified in any invoice within calendar days of the invoice's date, a late fee equal to <$X> shall be added to the amount due and interest of percent per annum shall accrue from the calendar day following the invoice's date. Applicable Law This contract shall be governed by the laws of the County of ________ in the State of _______ and any applicable Federal law. Signatures In witness of their agreement to the terms above, the parties or their authorized agents hereby affix their signatures: ____________________________________ _________________________________ (Printed Name of Client or agent) (Printed Name of Provider or agent) ____________________________________ _________________________________ (Signature of Client or agent) (Date) (Signature of Provider or agent) (Date)",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Clause aligns with baseline policy expectations."
+      }
+    ],
+    "risks": [],
+    "overall_risk_score": 25,
+    "summary": "Extracted 1 clauses. Overall risk is LOW."
+  },
+  {
+    "contract": {
+      "id": "TEST001",
+      "filename": "sample_contract.txt",
+      "status": "analyzed",
+      "created_at": "2026-04-10T09:31:05.996079",
+      "overall_risk_score": 75,
+      "risk_level": "HIGH",
+      "summary": "Extracted 9 clauses. Overall risk is HIGH. Identified 12 risk items."
+    },
+    "clauses": [
+      {
+        "id": "3e315584-fb0b-4fe4-a04a-9c95f918a134",
+        "clause_type": "Parties",
+        "text": "This agreement is between ABC Corporation (\"Company\") and XYZ Services (\"Client\").",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Clause aligns with baseline policy expectations."
+      },
+      {
+        "id": "17bca2e1-007d-4fb1-87ab-e0b108128dec",
+        "clause_type": "Payment Terms",
+        "text": "Client shall pay Company within 60 days of receiving invoice. Late payments will incur interest at 2% per month. No advance payments are required.",
+        "risk_level": "HIGH",
+        "risk_score": 75,
+        "explanation": "Payment window exceeds the 30-day policy."
+      },
+      {
+        "id": "c1ea43ba-d091-4df6-9c81-d8f835a0032c",
+        "clause_type": "Termination",
+        "text": "Either party may terminate this agreement with 15 days written notice. Upon termination, Client shall pay for all services rendered up to the termination date.",
+        "risk_level": "HIGH",
+        "risk_score": 75,
+        "explanation": "Termination notice is shorter than the 30-day policy requirement."
+      },
+      {
+        "id": "ec29e52f-7a8a-44de-ac9c-97bebdb4628b",
+        "clause_type": "Liability and Indemnification",
+        "text": "Company's total liability under this agreement shall not exceed $1,000,000. Client agrees to indemnify Company against all claims arising from Client's use of the services.",
+        "risk_level": "HIGH",
+        "risk_score": 75,
+        "explanation": "Liability cap is not tied to contract value."
+      },
+      {
+        "id": "65757c6d-983d-43c7-9a37-279b355e1640",
+        "clause_type": "Intellectual Property",
+        "text": "All deliverables, code, and materials created by Company remain the property of Company. Client receives a non-exclusive license to use the deliverables for their business purposes.",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Client intellectual property protections are not explicitly described."
+      },
+      {
+        "id": "60439905-a2d8-4bca-91f8-cf890b3fc76b",
+        "clause_type": "Data Protection",
+        "text": "Both parties agree to comply with applicable data protection laws. Company will implement reasonable security measures to protect Client data.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "Data protection clause does not explicitly reference GDPR and CCPA requirements."
+      },
+      {
+        "id": "303690fd-7a87-42dc-a28d-735b693eb21c",
+        "clause_type": "Force Majeure",
+        "text": "Neither party shall be liable for delays caused by events beyond their reasonable control, including natural disasters, war, or government regulations.",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Standard force majeure language presents limited risk."
+      },
+      {
+        "id": "abc0fb30-0175-46aa-80be-b9ad3c5d6349",
+        "clause_type": "Governing Law",
+        "text": "This agreement shall be governed by the laws of the State of California.",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Clause aligns with baseline policy expectations."
+      },
+      {
+        "id": "96705df7-4326-42fa-aafe-a6f8300a8932",
+        "clause_type": "Signatures",
+        "text": "[Signatures would go here]",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Clause aligns with baseline policy expectations."
+      }
+    ],
+    "risks": [
+      {
+        "id": "0d7519a9-b540-4a6c-823c-d5fa61d15df7",
+        "category": "Payment Terms Policy",
+        "severity": "HIGH",
+        "description": "Payment window exceeds the 30-day policy.",
+        "clause_reference": "Payment Terms",
+        "recommendation": "Review: Payment window exceeds the 30-day policy."
+      },
+      {
+        "id": "2c35c177-2c00-4a5e-9c61-65844d7496a7",
+        "category": "Payment Terms Policy",
+        "severity": "MEDIUM",
+        "description": "Late payment penalty exceeds the 1.5% monthly policy cap.",
+        "clause_reference": "Payment Terms",
+        "recommendation": "Review: Late payment penalty exceeds the 1.5% monthly policy cap."
+      },
+      {
+        "id": "aab07a3c-18ca-4d64-b9cc-a8eee46f17ec",
+        "category": "Payment Terms Policy",
+        "severity": "LOW",
+        "description": "Advance payment language may conflict with company policy for high-value contracts.",
+        "clause_reference": "Payment Terms",
+        "recommendation": "Review: Advance payment language may conflict with company policy for high-value contracts."
+      },
+      {
+        "id": "cdc6ab1a-3057-46a1-b822-385f18293d53",
+        "category": "Termination Policy",
+        "severity": "HIGH",
+        "description": "Termination notice is shorter than the 30-day policy requirement.",
+        "clause_reference": "Termination",
+        "recommendation": "Review: Termination notice is shorter than the 30-day policy requirement."
+      },
+      {
+        "id": "2c261cb7-94c2-4ef4-906f-2d94eb4d581d",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability cap is not tied to contract value.",
+        "clause_reference": "Liability and Indemnification",
+        "recommendation": "Review: Liability cap is not tied to contract value."
+      },
+      {
+        "id": "3a82ddfe-dc9c-465a-bf47-8788a3392691",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Indemnification appears one-sided instead of mutual.",
+        "clause_reference": "Liability and Indemnification",
+        "recommendation": "Review: Indemnification appears one-sided instead of mutual."
+      },
+      {
+        "id": "16f15646-0d0c-41be-af8d-c60e6eb6da0e",
+        "category": "Intellectual Property Policy",
+        "severity": "LOW",
+        "description": "Client intellectual property protections are not explicitly described.",
+        "clause_reference": "Intellectual Property",
+        "recommendation": "Review: Client intellectual property protections are not explicitly described."
+      },
+      {
+        "id": "19233e03-6d30-463a-b5ce-f6e778c3562c",
+        "category": "Data Protection Policy",
+        "severity": "MEDIUM",
+        "description": "Data protection clause does not explicitly reference GDPR and CCPA requirements.",
+        "clause_reference": "Data Protection",
+        "recommendation": "Review: Data protection clause does not explicitly reference GDPR and CCPA requirements."
+      },
+      {
+        "id": "b2977796-276f-4a77-80da-d8359e0153f2",
+        "category": "Data Protection Policy",
+        "severity": "MEDIUM",
+        "description": "Breach notification timing is missing the 72-hour policy requirement.",
+        "clause_reference": "Data Protection",
+        "recommendation": "Review: Breach notification timing is missing the 72-hour policy requirement."
+      },
+      {
+        "id": "d0f7edfe-e8ca-49a6-b729-6576dc0b4e1b",
+        "category": "Payment Terms",
+        "severity": "HIGH",
+        "description": "Payment window exceeds the 30-day policy.",
+        "clause_reference": "Payment Terms",
+        "recommendation": "Review this clause with legal counsel."
+      },
+      {
+        "id": "cb43c20e-7184-4341-b3e6-1d92ed67a804",
+        "category": "Termination",
+        "severity": "HIGH",
+        "description": "Termination notice is shorter than the 30-day policy requirement.",
+        "clause_reference": "Termination",
+        "recommendation": "Review this clause with legal counsel."
+      },
+      {
+        "id": "87e930d3-76dd-42ce-97bb-aa494dd6f9cf",
+        "category": "Liability and Indemnification",
+        "severity": "HIGH",
+        "description": "Liability cap is not tied to contract value.",
+        "clause_reference": "Liability and Indemnification",
+        "recommendation": "Review this clause with legal counsel."
+      }
+    ],
+    "overall_risk_score": 75,
+    "summary": "Extracted 9 clauses. Overall risk is HIGH. Identified 12 risk items."
+  },
+  {
+    "contract": {
+      "id": "TEST002",
+      "filename": "sample_contract.txt",
+      "status": "analyzed",
+      "created_at": "2026-04-10T09:32:24.616329",
+      "overall_risk_score": 75,
+      "risk_level": "HIGH",
+      "summary": "Extracted 9 clauses. Overall risk is HIGH. Identified 12 risk items."
+    },
+    "clauses": [
+      {
+        "id": "da1ef229-202a-4260-bd23-106eea995d82",
+        "clause_type": "Parties",
+        "text": "This agreement is between ABC Corporation (\"Company\") and XYZ Services (\"Client\").",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Clause aligns with baseline policy expectations."
+      },
+      {
+        "id": "d3e4fdad-14bf-4172-aae2-4b51c96d2984",
+        "clause_type": "Payment Terms",
+        "text": "Client shall pay Company within 60 days of receiving invoice. Late payments will incur interest at 2% per month. No advance payments are required.",
+        "risk_level": "HIGH",
+        "risk_score": 75,
+        "explanation": "Payment window exceeds the 30-day policy."
+      },
+      {
+        "id": "522f63c7-63fa-453a-b202-090be2ddc711",
+        "clause_type": "Termination",
+        "text": "Either party may terminate this agreement with 15 days written notice. Upon termination, Client shall pay for all services rendered up to the termination date.",
+        "risk_level": "HIGH",
+        "risk_score": 75,
+        "explanation": "Termination notice is shorter than the 30-day policy requirement."
+      },
+      {
+        "id": "d58d46b5-26bf-45f4-9814-9963beb53c84",
+        "clause_type": "Liability and Indemnification",
+        "text": "Company's total liability under this agreement shall not exceed $1,000,000. Client agrees to indemnify Company against all claims arising from Client's use of the services.",
+        "risk_level": "HIGH",
+        "risk_score": 75,
+        "explanation": "Liability cap is not tied to contract value."
+      },
+      {
+        "id": "7cd0acec-ffbc-4484-8784-b1c64bc41e5d",
+        "clause_type": "Intellectual Property",
+        "text": "All deliverables, code, and materials created by Company remain the property of Company. Client receives a non-exclusive license to use the deliverables for their business purposes.",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Client intellectual property protections are not explicitly described."
+      },
+      {
+        "id": "85ac574d-f66e-4c78-a711-2d2ae269040d",
+        "clause_type": "Data Protection",
+        "text": "Both parties agree to comply with applicable data protection laws. Company will implement reasonable security measures to protect Client data.",
+        "risk_level": "MEDIUM",
+        "risk_score": 50,
+        "explanation": "Data protection clause does not explicitly reference GDPR and CCPA requirements."
+      },
+      {
+        "id": "219a08c9-9ac4-4118-a203-7fdec025e9d0",
+        "clause_type": "Force Majeure",
+        "text": "Neither party shall be liable for delays caused by events beyond their reasonable control, including natural disasters, war, or government regulations.",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Standard force majeure language presents limited risk."
+      },
+      {
+        "id": "40128c70-5a71-4080-925b-ff556d57f293",
+        "clause_type": "Governing Law",
+        "text": "This agreement shall be governed by the laws of the State of California.",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Clause aligns with baseline policy expectations."
+      },
+      {
+        "id": "add792d0-c794-40f6-826f-fdda25b15619",
+        "clause_type": "Signatures",
+        "text": "[Signatures would go here]",
+        "risk_level": "LOW",
+        "risk_score": 25,
+        "explanation": "Clause aligns with baseline policy expectations."
+      }
+    ],
+    "risks": [
+      {
+        "id": "771948a4-6ac4-4d23-9e99-7532e2f22101",
+        "category": "Payment Terms Policy",
+        "severity": "HIGH",
+        "description": "Payment window exceeds the 30-day policy.",
+        "clause_reference": "Payment Terms",
+        "recommendation": "Review: Payment window exceeds the 30-day policy."
+      },
+      {
+        "id": "5883f706-41c3-487a-aefc-657e9bad2792",
+        "category": "Payment Terms Policy",
+        "severity": "MEDIUM",
+        "description": "Late payment penalty exceeds the 1.5% monthly policy cap.",
+        "clause_reference": "Payment Terms",
+        "recommendation": "Review: Late payment penalty exceeds the 1.5% monthly policy cap."
+      },
+      {
+        "id": "48370ec6-d330-40be-b406-c6e4f9c699d0",
+        "category": "Payment Terms Policy",
+        "severity": "LOW",
+        "description": "Advance payment language may conflict with company policy for high-value contracts.",
+        "clause_reference": "Payment Terms",
+        "recommendation": "Review: Advance payment language may conflict with company policy for high-value contracts."
+      },
+      {
+        "id": "597da92f-d90e-42fc-a225-3f52072e9851",
+        "category": "Termination Policy",
+        "severity": "HIGH",
+        "description": "Termination notice is shorter than the 30-day policy requirement.",
+        "clause_reference": "Termination",
+        "recommendation": "Review: Termination notice is shorter than the 30-day policy requirement."
+      },
+      {
+        "id": "e13e783c-ff49-4d66-865e-1d3faa5a6e27",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Liability cap is not tied to contract value.",
+        "clause_reference": "Liability and Indemnification",
+        "recommendation": "Review: Liability cap is not tied to contract value."
+      },
+      {
+        "id": "f162074d-4d92-476a-94a4-8bff08b9b65c",
+        "category": "Liability Policy",
+        "severity": "HIGH",
+        "description": "Indemnification appears one-sided instead of mutual.",
+        "clause_reference": "Liability and Indemnification",
+        "recommendation": "Review: Indemnification appears one-sided instead of mutual."
+      },
+      {
+        "id": "a04f8243-42db-4038-ae36-873ead88f3f8",
+        "category": "Intellectual Property Policy",
+        "severity": "LOW",
+        "description": "Client intellectual property protections are not explicitly described.",
+        "clause_reference": "Intellectual Property",
+        "recommendation": "Review: Client intellectual property protections are not explicitly described."
+      },
+      {
+        "id": "91b98312-d09e-44e7-9ccf-a678dad27a9f",
+        "category": "Data Protection Policy",
+        "severity": "MEDIUM",
+        "description": "Data protection clause does not explicitly reference GDPR and CCPA requirements.",
+        "clause_reference": "Data Protection",
+        "recommendation": "Review: Data protection clause does not explicitly reference GDPR and CCPA requirements."
+      },
+      {
+        "id": "3c8f31c0-846c-4338-8a2c-32d09bd9e38a",
+        "category": "Data Protection Policy",
+        "severity": "MEDIUM",
+        "description": "Breach notification timing is missing the 72-hour policy requirement.",
+        "clause_reference": "Data Protection",
+        "recommendation": "Review: Breach notification timing is missing the 72-hour policy requirement."
+      },
+      {
+        "id": "86dd1a83-9638-4f52-8931-50f0d174d09a",
+        "category": "Payment Terms",
+        "severity": "HIGH",
+        "description": "Payment window exceeds the 30-day policy.",
+        "clause_reference": "Payment Terms",
+        "recommendation": "Review this clause with legal counsel."
+      },
+      {
+        "id": "eb1b0476-7591-4c88-a376-fc65647594d1",
+        "category": "Termination",
+        "severity": "HIGH",
+        "description": "Termination notice is shorter than the 30-day policy requirement.",
+        "clause_reference": "Termination",
+        "recommendation": "Review this clause with legal counsel."
+      },
+      {
+        "id": "8599ff46-0f0f-49de-8ef4-c9a1f4d889de",
+        "category": "Liability and Indemnification",
+        "severity": "HIGH",
+        "description": "Liability cap is not tied to contract value.",
+        "clause_reference": "Liability and Indemnification",
+        "recommendation": "Review this clause with legal counsel."
+      }
+    ],
+    "overall_risk_score": 75,
+    "summary": "Extracted 9 clauses. Overall risk is HIGH. Identified 12 risk items."
+  }
+]
